@@ -4,7 +4,8 @@
 
 ## 1. Overview
 
-This project analyzes Superstore retail sales data covering the period from January 1, 2015, to December 31, 2017, using Microsoft Power BI.
+An interactive Power BI dashboard analyzing Superstore retail sales and profitability (2015–2017).
+I created this project as an introduction to Power BI and dashboard design.
 
 ## 2. Business Problem
 
@@ -18,11 +19,8 @@ This project analyzes Superstore retail sales data covering the period from Janu
 
 ## 3. Tools & Technologies
 
-- **Microsoft Excel:** Data inspection and preliminary analysis
 - **Power BI Desktop:** Data modeling, analysis, and dashboard development
-- **Power Query:** Data cleaning and transformation
 - **DAX:** KPI calculations and analytical measures
-- **Data Modeling:** Establishing relationships between tables
 
 ## 4. Key Findings
 
@@ -56,3 +54,6 @@ During the 2015–2017 period, the analysis covered **790 customers**, approxima
 - **Customer Distribution:** The Consumer segment also stood out in terms of customer count.
 - **Top Customers:** The top 10 customers by sales, including Tamara Chand, were identified to evaluate high-value customers and their contributions to total revenue.
 - **Segment Profit Trends:** The Consumer segment generally led monthly profit performance, while Corporate and Home Office showed fluctuations over time. Date filters allow further investigation of these changes across specific periods.
+
+### Data set
+- ı choosed data set from github as Sample-Superstore.xlsx
